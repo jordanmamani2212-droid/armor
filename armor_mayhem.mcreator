@@ -1,0 +1,133 @@
+{
+  "mod_elements": [
+    {
+      "name": "Redsoldier1",
+      "type": "animatedentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "redsoldier_1",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/armormayhem/entity/Redsoldier1Entity.java",
+          "src/main/java/net/mcreator/armormayhem/client/renderer/Redsoldier1Renderer.java",
+          "src/main/resources/data/armor_mayhem/forge/biome_modifier/redsoldier_1_biome_modifier.json",
+          "src/main/resources/assets/armor_mayhem/models/item/redsoldier_1_spawn_egg.json",
+          "src/main/java/net/mcreator/armormayhem/entity/model/Redsoldier1Model.java"
+        ]
+      }
+    },
+    {
+      "name": "ProjectilMG",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "projectil_mg",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/armor_mayhem/models/item/projectil_mg.json",
+          "src/main/java/net/mcreator/armormayhem/item/ProjectilMGItem.java"
+        ]
+      }
+    },
+    {
+      "name": "MachinegunprojectilCuandoElProyectilAlcanzaUnBloque",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "machinegunprojectil_cuando_el_proyectil_alcanza_un_bloque",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/armormayhem/procedures/MachinegunprojectilCuandoElProyectilAlcanzaUnBloqueProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Machinegunprojectil",
+      "type": "projectile",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "machinegunprojectil",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/armormayhem/entity/MachinegunprojectilEntity.java"
+        ]
+      }
+    },
+    {
+      "name": "Redsoldier1AlEstarViva",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "redsoldier_1_al_estar_viva",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/armormayhem/procedures/Redsoldier1AlEstarVivaProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Redsoldier1AlGenerarse",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "redsoldier_1_al_generarse",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/armormayhem/procedures/Redsoldier1AlGenerarseProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {},
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "entity.armor_mayhem.redsoldier_1": "Redsoldier 1",
+      "item.armor_mayhem.projectil_mg": "Projectil MG",
+      "item.armor_mayhem.redsoldier_1_spawn_egg": "Redsoldier 1 Spawn Egg"
+    }
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "armor_mayhem",
+    "modName": "Armor Mayhem",
+    "version": "1.0.0",
+    "author": "Jordan, MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [
+      "geckolib"
+    ],
+    "currentGenerator": "forge-1.20.1",
+    "credits": "Created using mod maker MCreator - https://mcreator.net/about",
+    "modElementsPackage": "net.mcreator.armormayhem"
+  },
+  "mcreatorVersion": 202400452410
+}
